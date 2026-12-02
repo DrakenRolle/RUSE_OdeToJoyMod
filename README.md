@@ -16,6 +16,10 @@ scripts, and the exact list of open-data files the release was made from. The
 generate the mod on your own PC, from your own copy of the game
 ([why](docs/BUILDING.md#what-is-not-in-this-repository-and-why)).
 
+![In the game: Western and Central Europe from the map-table view, from the British Isles to the Mediterranean](docs/images/ingame-europe.jpg)
+*In the game: Western and Central Europe from the map-table view, in a 1 v 1 test game. The West's HQ at London (blue)
+is on the upper left, the East's HQ (red) on the right; the sector borders run along the countries.*
+
 | | |
 | --- | --- |
 | ![The whole map from above](docs/images/overview.png) | ![Western and Central Europe close up](docs/images/detail-central.png) |
@@ -23,8 +27,8 @@ generate the mod on your own PC, from your own copy of the game
 | ![Relief and sectors](docs/images/relief-sectors.png) | ![Hiding and movement around Prague](docs/images/cover-hiding.png) |
 | **Relief and sectors.** Relief from open elevation data, scaled to the game and hill-shaded, with the 27 sectors (countries, and regions made of the small ones) and the HQs. | **Hiding and movement around Prague.** The hex plan (left) beside what the build makes of each kind of hex (right): where infantry hide, which woods are closed to vehicles, and the solid towns whose buildings block sight, with each kind's share of hiding or blocking ground. Both halves are drawn from the hex plan. |
 
-The pictures are drawn by [`generator/render_images.py`](generator/render_images.py) from the generator's own data.
-They are not screenshots of the game.
+The four pictures in the table are drawn by [`generator/render_images.py`](generator/render_images.py) from the
+generator's own data; only the picture above them is a screenshot of the game.
 
 ## Features
 
