@@ -1,0 +1,4 @@
+[submodule "RUSE-2.0-Project"]
+	path = RUSE-2.0-Project
+	url = https://github.com/sneadtristen6/R.U.S.E-2.0-Project.git
+	ignore = dirty

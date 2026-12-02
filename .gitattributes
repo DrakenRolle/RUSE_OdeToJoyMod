@@ -1,0 +1,19 @@
+# Text is stored and checked out with LF (as the R.U.S.E. 2.0 engine does), whatever core.autocrlf says
+* text=auto eol=lf
+
+# The engine patch must stay byte-exact (LF, never converted): without this, a clone on a machine with
+# core.autocrlf=true checks it out with CRLF and `git apply` fails ("patch does not apply")
+*.patch -text
+*.diff  -text
+
+# Windows scripts keep CRLF in the working tree
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.npy binary
+*.pkl binary

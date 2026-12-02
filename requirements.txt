@@ -1,0 +1,8 @@
+# Ode to Joy: what the map generator (generator/build_v2.py) and the parts of the R.U.S.E. 2.0 engine it runs
+# (RUSE-2.0-Project/src: rusemod, ruse_mod_engine) import. Python 3.12, 64-bit (built and tested with 3.12.10).
+# Pinned to the versions the v0.1.0 map was built with: the same data and versions give the same map, and so the
+# same join code (docs/BUILDING.md). Install with tools/setup.ps1, or: python -m pip install -r requirements.txt
+numpy==2.5.4
+scipy==1.18.1
+pillow==13.0.0
+# The old v1 generator (generator/build_map.py, legacy) also needs scikit-image==0.26.0; build_v2.py does not.

@@ -1,0 +1,2662 @@
+{
+ "107": {
+  "uses": 61,
+  "multi": true,
+  "box_m": [
+   472,
+   368
+  ],
+  "asphalt": 0,
+  "tracks": 250,
+  "edges": [],
+  "trees": 177,
+  "buildings": 9,
+  "plants": 17049,
+  "props": 1006,
+  "stickers": 1776,
+  "stones": 4724,
+  "wet": 214,
+  "objects": 24991,
+  "bytes_own": 62800
+ },
+ "108": {
+  "uses": 56,
+  "multi": false,
+  "box_m": [
+   279,
+   251
+  ],
+  "asphalt": 112,
+  "tracks": 247,
+  "edges": [
+   [
+    0,
+    0.5,
+    8
+   ],
+   [
+    2,
+    -0.3,
+    7
+   ]
+  ],
+  "trees": 104,
+  "buildings": 1,
+  "plants": 8594,
+  "props": 195,
+  "stickers": 689,
+  "stones": 513,
+  "wet": 51,
+  "objects": 10455,
+  "bytes_own": 79904
+ },
+ "37": {
+  "uses": 54,
+  "multi": false,
+  "box_m": [
+   281,
+   264
+  ],
+  "asphalt": 68,
+  "tracks": 194,
+  "edges": [
+   [
+    1,
+    0.6,
+    4
+   ],
+   [
+    5,
+    -19.1,
+    5
+   ]
+  ],
+  "trees": 462,
+  "buildings": 26,
+  "plants": 14615,
+  "props": 949,
+  "stickers": 1038,
+  "stones": 1048,
+  "wet": 205,
+  "objects": 18411,
+  "bytes_own": 128
+ },
+ "69": {
+  "uses": 49,
+  "multi": false,
+  "box_m": [
+   279,
+   251
+  ],
+  "asphalt": 101,
+  "tracks": 249,
+  "edges": [
+   [
+    0,
+    0.8,
+    6
+   ],
+   [
+    2,
+    -0.2,
+    6
+   ]
+  ],
+  "trees": 148,
+  "buildings": 2,
+  "plants": 6675,
+  "props": 172,
+  "stickers": 679,
+  "stones": 625,
+  "wet": 40,
+  "objects": 8651,
+  "bytes_own": 1328
+ },
+ "72": {
+  "uses": 43,
+  "multi": false,
+  "box_m": [
+   280,
+   264
+  ],
+  "asphalt": 0,
+  "tracks": 275,
+  "edges": [],
+  "trees": 374,
+  "buildings": 8,
+  "plants": 16997,
+  "props": 686,
+  "stickers": 1262,
+  "stones": 975,
+  "wet": 259,
+  "objects": 20577,
+  "bytes_own": 43088
+ },
+ "96": {
+  "uses": 38,
+  "multi": false,
+  "box_m": [
+   280,
+   244
+  ],
+  "asphalt": 129,
+  "tracks": 194,
+  "edges": [
+   [
+    1,
+    0.7,
+    7
+   ],
+   [
+    4,
+    -0.8,
+    6
+   ]
+  ],
+  "trees": 178,
+  "buildings": 6,
+  "plants": 16620,
+  "props": 672,
+  "stickers": 1198,
+  "stones": 929,
+  "wet": 252,
+  "objects": 19926,
+  "bytes_own": 60848
+ },
+ "73": {
+  "uses": 37,
+  "multi": false,
+  "box_m": [
+   286,
+   253
+  ],
+  "asphalt": 0,
+  "tracks": 172,
+  "edges": [],
+  "trees": 271,
+  "buildings": 17,
+  "plants": 7216,
+  "props": 700,
+  "stickers": 966,
+  "stones": 2064,
+  "wet": 123,
+  "objects": 11406,
+  "bytes_own": 37008
+ },
+ "116": {
+  "uses": 29,
+  "multi": false,
+  "box_m": [
+   277,
+   261
+  ],
+  "asphalt": 121,
+  "tracks": 73,
+  "edges": [
+   [
+    1,
+    -0.2,
+    6
+   ],
+   [
+    4,
+    0.0,
+    6
+   ]
+  ],
+  "trees": 79,
+  "buildings": 17,
+  "plants": 9367,
+  "props": 521,
+  "stickers": 888,
+  "stones": 2754,
+  "wet": 107,
+  "objects": 13827,
+  "bytes_own": 53120
+ },
+ "84": {
+  "uses": 28,
+  "multi": false,
+  "box_m": [
+   271,
+   271
+  ],
+  "asphalt": 0,
+  "tracks": 63,
+  "edges": [],
+  "trees": 594,
+  "buildings": 4,
+  "plants": 10594,
+  "props": 614,
+  "stickers": 1157,
+  "stones": 2538,
+  "wet": 91,
+  "objects": 15564,
+  "bytes_own": 33312
+ },
+ "36": {
+  "uses": 26,
+  "multi": true,
+  "box_m": [
+   484,
+   486
+  ],
+  "asphalt": 0,
+  "tracks": 573,
+  "edges": [],
+  "trees": 376,
+  "buildings": 11,
+  "plants": 24585,
+  "props": 1262,
+  "stickers": 2552,
+  "stones": 2127,
+  "wet": 348,
+  "objects": 31486,
+  "bytes_own": 119888
+ },
+ "117": {
+  "uses": 24,
+  "multi": false,
+  "box_m": [
+   286,
+   251
+  ],
+  "asphalt": 121,
+  "tracks": 135,
+  "edges": [
+   [
+    1,
+    -0.1,
+    6
+   ],
+   [
+    4,
+    -0.1,
+    6
+   ]
+  ],
+  "trees": 261,
+  "buildings": 12,
+  "plants": 5839,
+  "props": 604,
+  "stickers": 944,
+  "stones": 2047,
+  "wet": 113,
+  "objects": 9963,
+  "bytes_own": 44912
+ },
+ "125": {
+  "uses": 24,
+  "multi": false,
+  "box_m": [
+   286,
+   250
+  ],
+  "asphalt": 78,
+  "tracks": 148,
+  "edges": [
+   [
+    1,
+    0.6,
+    6
+   ],
+   [
+    4,
+    0.7,
+    4
+   ]
+  ],
+  "trees": 523,
+  "buildings": 33,
+  "plants": 6633,
+  "props": 769,
+  "stickers": 897,
+  "stones": 1783,
+  "wet": 134,
+  "objects": 10876,
+  "bytes_own": 69248
+ },
+ "35": {
+  "uses": 23,
+  "multi": true,
+  "box_m": [
+   686,
+   476
+  ],
+  "asphalt": 0,
+  "tracks": 789,
+  "edges": [],
+  "trees": 741,
+  "buildings": 33,
+  "plants": 30689,
+  "props": 2239,
+  "stickers": 3739,
+  "stones": 4381,
+  "wet": 613,
+  "objects": 42611,
+  "bytes_own": 110496
+ },
+ "158": {
+  "uses": 22,
+  "multi": false,
+  "box_m": [
+   282,
+   253
+  ],
+  "asphalt": 75,
+  "tracks": 226,
+  "edges": [
+   [
+    1,
+    7.8,
+    4
+   ],
+   [
+    4,
+    -8.1,
+    4
+   ]
+  ],
+  "trees": 606,
+  "buildings": 25,
+  "plants": 13200,
+  "props": 844,
+  "stickers": 1136,
+  "stones": 711,
+  "wet": 208,
+  "objects": 16823,
+  "bytes_own": 82624
+ },
+ "76": {
+  "uses": 22,
+  "multi": false,
+  "box_m": [
+   301,
+   281
+  ],
+  "asphalt": 0,
+  "tracks": 43,
+  "edges": [],
+  "trees": 22,
+  "buildings": 1,
+  "plants": 3293,
+  "props": 124,
+  "stickers": 1059,
+  "stones": 76,
+  "wet": 2301,
+  "objects": 4618,
+  "bytes_own": 8528
+ },
+ "75": {
+  "uses": 18,
+  "multi": false,
+  "box_m": [
+   301,
+   277
+  ],
+  "asphalt": 0,
+  "tracks": 20,
+  "edges": [],
+  "trees": 72,
+  "buildings": 8,
+  "plants": 3993,
+  "props": 125,
+  "stickers": 892,
+  "stones": 199,
+  "wet": 2209,
+  "objects": 5309,
+  "bytes_own": 13552
+ },
+ "71": {
+  "uses": 17,
+  "multi": false,
+  "box_m": [
+   216,
+   264
+  ],
+  "asphalt": 0,
+  "tracks": 77,
+  "edges": [],
+  "trees": 89,
+  "buildings": 2,
+  "plants": 9634,
+  "props": 300,
+  "stickers": 781,
+  "stones": 778,
+  "wet": 212,
+  "objects": 11661,
+  "bytes_own": 19440
+ },
+ "150": {
+  "uses": 14,
+  "multi": false,
+  "box_m": [
+   304,
+   271
+  ],
+  "asphalt": 0,
+  "tracks": 2,
+  "edges": [],
+  "trees": 1070,
+  "buildings": 1,
+  "plants": 11203,
+  "props": 104,
+  "stickers": 909,
+  "stones": 946,
+  "wet": 8,
+  "objects": 14235,
+  "bytes_own": 13792
+ },
+ "123": {
+  "uses": 13,
+  "multi": false,
+  "box_m": [
+   291,
+   256
+  ],
+  "asphalt": 52,
+  "tracks": 149,
+  "edges": [
+   [
+    0,
+    1.2,
+    4
+   ],
+   [
+    5,
+    -0.9,
+    4
+   ]
+  ],
+  "trees": 674,
+  "buildings": 17,
+  "plants": 10103,
+  "props": 688,
+  "stickers": 1007,
+  "stones": 2319,
+  "wet": 185,
+  "objects": 15009,
+  "bytes_own": 84288
+ },
+ "146": {
+  "uses": 12,
+  "multi": false,
+  "box_m": [
+   309,
+   284
+  ],
+  "asphalt": 125,
+  "tracks": 2,
+  "edges": [
+   [
+    1,
+    -0.1,
+    7
+   ],
+   [
+    4,
+    -0.1,
+    6
+   ]
+  ],
+  "trees": 1593,
+  "buildings": 0,
+  "plants": 11482,
+  "props": 88,
+  "stickers": 1038,
+  "stones": 334,
+  "wet": 5,
+  "objects": 14662,
+  "bytes_own": 100832
+ },
+ "81": {
+  "uses": 12,
+  "multi": false,
+  "box_m": [
+   286,
+   278
+  ],
+  "asphalt": 0,
+  "tracks": 52,
+  "edges": [],
+  "trees": 833,
+  "buildings": 0,
+  "plants": 6811,
+  "props": 165,
+  "stickers": 1012,
+  "stones": 619,
+  "wet": 58,
+  "objects": 9492,
+  "bytes_own": 30096
+ },
+ "33": {
+  "uses": 10,
+  "multi": true,
+  "box_m": [
+   715,
+   722
+  ],
+  "asphalt": 0,
+  "tracks": 1152,
+  "edges": [],
+  "trees": 1145,
+  "buildings": 19,
+  "plants": 53697,
+  "props": 2440,
+  "stickers": 5059,
+  "stones": 5631,
+  "wet": 708,
+  "objects": 69143,
+  "bytes_own": 191296
+ },
+ "22": {
+  "uses": 9,
+  "multi": true,
+  "box_m": [
+   326,
+   303
+  ],
+  "asphalt": 112,
+  "tracks": 0,
+  "edges": [],
+  "trees": 1423,
+  "buildings": 0,
+  "plants": 10317,
+  "props": 28,
+  "stickers": 922,
+  "stones": 266,
+  "wet": 0,
+  "objects": 13068,
+  "bytes_own": 160
+ },
+ "77": {
+  "uses": 9,
+  "multi": false,
+  "box_m": [
+   289,
+   267
+  ],
+  "asphalt": 0,
+  "tracks": 57,
+  "edges": [],
+  "trees": 22,
+  "buildings": 1,
+  "plants": 8254,
+  "props": 132,
+  "stickers": 1390,
+  "stones": 350,
+  "wet": 2252,
+  "objects": 10206,
+  "bytes_own": 45952
+ },
+ "74": {
+  "uses": 9,
+  "multi": true,
+  "box_m": [
+   319,
+   308
+  ],
+  "asphalt": 0,
+  "tracks": 105,
+  "edges": [],
+  "trees": 262,
+  "buildings": 5,
+  "plants": 8388,
+  "props": 176,
+  "stickers": 1481,
+  "stones": 106,
+  "wet": 3482,
+  "objects": 10523,
+  "bytes_own": 15664
+ },
+ "87": {
+  "uses": 9,
+  "multi": false,
+  "box_m": [
+   281,
+   262
+  ],
+  "asphalt": 68,
+  "tracks": 187,
+  "edges": [
+   [
+    1,
+    0.6,
+    4
+   ],
+   [
+    5,
+    -19.1,
+    5
+   ]
+  ],
+  "trees": 431,
+  "buildings": 1,
+  "plants": 13742,
+  "props": 518,
+  "stickers": 1036,
+  "stones": 993,
+  "wet": 201,
+  "objects": 16976,
+  "bytes_own": 75728
+ },
+ "34": {
+  "uses": 8,
+  "multi": true,
+  "box_m": [
+   479,
+   721
+  ],
+  "asphalt": 0,
+  "tracks": 910,
+  "edges": [],
+  "trees": 1223,
+  "buildings": 21,
+  "plants": 54859,
+  "props": 1959,
+  "stickers": 4102,
+  "stones": 3905,
+  "wet": 430,
+  "objects": 66979,
+  "bytes_own": 129488
+ },
+ "211": {
+  "uses": 7,
+  "multi": false,
+  "box_m": [
+   284,
+   250
+  ],
+  "asphalt": 158,
+  "tracks": 50,
+  "edges": [
+   [
+    0,
+    -0.0,
+    9
+   ],
+   [
+    1,
+    -0.0,
+    6
+   ],
+   [
+    3,
+    0.3,
+    6
+   ],
+   [
+    5,
+    -2.5,
+    4
+   ]
+  ],
+  "trees": 785,
+  "buildings": 37,
+  "plants": 6131,
+  "props": 725,
+  "stickers": 752,
+  "stones": 260,
+  "wet": 53,
+  "objects": 8910,
+  "bytes_own": 101616
+ },
+ "111": {
+  "uses": 6,
+  "multi": false,
+  "box_m": [
+   286,
+   252
+  ],
+  "asphalt": 177,
+  "tracks": 124,
+  "edges": [
+   [
+    1,
+    -0.1,
+    6
+   ],
+   [
+    2,
+    0.2,
+    8
+   ],
+   [
+    4,
+    -0.1,
+    6
+   ]
+  ],
+  "trees": 268,
+  "buildings": 13,
+  "plants": 5784,
+  "props": 609,
+  "stickers": 923,
+  "stones": 2064,
+  "wet": 115,
+  "objects": 9964,
+  "bytes_own": 44496
+ },
+ "204": {
+  "uses": 6,
+  "multi": false,
+  "box_m": [
+   285,
+   246
+  ],
+  "asphalt": 197,
+  "tracks": 56,
+  "edges": [
+   [
+    1,
+    -0.9,
+    8
+   ],
+   [
+    3,
+    -0.1,
+    9
+   ],
+   [
+    5,
+    -0.1,
+    6
+   ]
+  ],
+  "trees": 86,
+  "buildings": 1,
+  "plants": 3853,
+  "props": 242,
+  "stickers": 833,
+  "stones": 625,
+  "wet": 106,
+  "objects": 5916,
+  "bytes_own": 44304
+ },
+ "115": {
+  "uses": 5,
+  "multi": false,
+  "box_m": [
+   282,
+   249
+  ],
+  "asphalt": 124,
+  "tracks": 98,
+  "edges": [
+   [
+    1,
+    -0.0,
+    6
+   ],
+   [
+    5,
+    -0.0,
+    7
+   ]
+  ],
+  "trees": 180,
+  "buildings": 6,
+  "plants": 6522,
+  "props": 480,
+  "stickers": 1008,
+  "stones": 1564,
+  "wet": 157,
+  "objects": 9982,
+  "bytes_own": 48368
+ },
+ "112": {
+  "uses": 5,
+  "multi": false,
+  "box_m": [
+   286,
+   251
+  ],
+  "asphalt": 39,
+  "tracks": 180,
+  "edges": [
+   [
+    1,
+    -0.1,
+    7
+   ]
+  ],
+  "trees": 391,
+  "buildings": 17,
+  "plants": 7040,
+  "props": 671,
+  "stickers": 972,
+  "stones": 1671,
+  "wet": 125,
+  "objects": 10981,
+  "bytes_own": 51632
+ },
+ "85": {
+  "uses": 5,
+  "multi": false,
+  "box_m": [
+   298,
+   276
+  ],
+  "asphalt": 0,
+  "tracks": 75,
+  "edges": [],
+  "trees": 797,
+  "buildings": 21,
+  "plants": 9441,
+  "props": 432,
+  "stickers": 1198,
+  "stones": 1523,
+  "wet": 154,
+  "objects": 13487,
+  "bytes_own": 41232
+ },
+ "32": {
+  "uses": 5,
+  "multi": true,
+  "box_m": [
+   697,
+   737
+  ],
+  "asphalt": 0,
+  "tracks": 1089,
+  "edges": [],
+  "trees": 1027,
+  "buildings": 27,
+  "plants": 64076,
+  "props": 2974,
+  "stickers": 6499,
+  "stones": 8374,
+  "wet": 727,
+  "objects": 84066,
+  "bytes_own": 127792
+ },
+ "79": {
+  "uses": 5,
+  "multi": false,
+  "box_m": [
+   302,
+   292
+  ],
+  "asphalt": 0,
+  "tracks": 3,
+  "edges": [],
+  "trees": 1616,
+  "buildings": 0,
+  "plants": 14359,
+  "props": 141,
+  "stickers": 980,
+  "stones": 408,
+  "wet": 25,
+  "objects": 17507,
+  "bytes_own": 31600
+ },
+ "24": {
+  "uses": 5,
+  "multi": true,
+  "box_m": [
+   382,
+   395
+  ],
+  "asphalt": 71,
+  "tracks": 212,
+  "edges": [],
+  "trees": 635,
+  "buildings": 15,
+  "plants": 8858,
+  "props": 447,
+  "stickers": 772,
+  "stones": 1663,
+  "wet": 85,
+  "objects": 12673,
+  "bytes_own": 96
+ },
+ "119": {
+  "uses": 5,
+  "multi": false,
+  "box_m": [
+   302,
+   292
+  ],
+  "asphalt": 0,
+  "tracks": 3,
+  "edges": [],
+  "trees": 1594,
+  "buildings": 0,
+  "plants": 14066,
+  "props": 141,
+  "stickers": 965,
+  "stones": 403,
+  "wet": 25,
+  "objects": 17172,
+  "bytes_own": 11168
+ },
+ "118": {
+  "uses": 5,
+  "multi": true,
+  "box_m": [
+   333,
+   297
+  ],
+  "asphalt": 0,
+  "tracks": 0,
+  "edges": [],
+  "trees": 1570,
+  "buildings": 0,
+  "plants": 14082,
+  "props": 0,
+  "stickers": 923,
+  "stones": 319,
+  "wet": 0,
+  "objects": 16894,
+  "bytes_own": 560
+ },
+ "109": {
+  "uses": 4,
+  "multi": false,
+  "box_m": [
+   270,
+   259
+  ],
+  "asphalt": 191,
+  "tracks": 137,
+  "edges": [
+   [
+    1,
+    0.1,
+    6
+   ],
+   [
+    3,
+    -0.0,
+    6
+   ],
+   [
+    4,
+    -0.1,
+    7
+   ]
+  ],
+  "trees": 114,
+  "buildings": 2,
+  "plants": 7966,
+  "props": 324,
+  "stickers": 722,
+  "stones": 549,
+  "wet": 65,
+  "objects": 10026,
+  "bytes_own": 62272
+ },
+ "207": {
+  "uses": 4,
+  "multi": false,
+  "box_m": [
+   281,
+   262
+  ],
+  "asphalt": 73,
+  "tracks": 75,
+  "edges": [
+   [
+    1,
+    -33.5,
+    5
+   ],
+   [
+    4,
+    19.9,
+    3
+   ]
+  ],
+  "trees": 454,
+  "buildings": 10,
+  "plants": 6344,
+  "props": 378,
+  "stickers": 680,
+  "stones": 247,
+  "wet": 48,
+  "objects": 8261,
+  "bytes_own": 91728
+ },
+ "208": {
+  "uses": 4,
+  "multi": false,
+  "box_m": [
+   278,
+   248
+  ],
+  "asphalt": 159,
+  "tracks": 97,
+  "edges": [
+   [
+    0,
+    0.8,
+    8
+   ],
+   [
+    1,
+    0.7,
+    4
+   ],
+   [
+    2,
+    -0.4,
+    7
+   ],
+   [
+    4,
+    -0.9,
+    6
+   ]
+  ],
+  "trees": 424,
+  "buildings": 47,
+  "plants": 8040,
+  "props": 939,
+  "stickers": 734,
+  "stones": 1240,
+  "wet": 125,
+  "objects": 11680,
+  "bytes_own": 142464
+ },
+ "80": {
+  "uses": 4,
+  "multi": true,
+  "box_m": [
+   472,
+   543
+  ],
+  "asphalt": 0,
+  "tracks": 352,
+  "edges": [],
+  "trees": 2652,
+  "buildings": 9,
+  "plants": 28147,
+  "props": 688,
+  "stickers": 2429,
+  "stones": 1019,
+  "wet": 170,
+  "objects": 35296,
+  "bytes_own": 198608
+ },
+ "110": {
+  "uses": 4,
+  "multi": false,
+  "box_m": [
+   285,
+   248
+  ],
+  "asphalt": 228,
+  "tracks": 46,
+  "edges": [
+   [
+    0,
+    0.2,
+    6
+   ],
+   [
+    1,
+    0.1,
+    6
+   ],
+   [
+    3,
+    -0.0,
+    6
+   ],
+   [
+    4,
+    -0.1,
+    7
+   ]
+  ],
+  "trees": 70,
+  "buildings": 2,
+  "plants": 4082,
+  "props": 437,
+  "stickers": 827,
+  "stones": 675,
+  "wet": 81,
+  "objects": 6376,
+  "bytes_own": 56912
+ },
+ "182": {
+  "uses": 4,
+  "multi": false,
+  "box_m": [
+   272,
+   253
+  ],
+  "asphalt": 199,
+  "tracks": 235,
+  "edges": [
+   [
+    1,
+    -3.0,
+    4
+   ],
+   [
+    2,
+    0.6,
+    6
+   ],
+   [
+    4,
+    2.7,
+    4
+   ],
+   [
+    5,
+    -0.1,
+    10
+   ]
+  ],
+  "trees": 591,
+  "buildings": 25,
+  "plants": 12115,
+  "props": 611,
+  "stickers": 1034,
+  "stones": 620,
+  "wet": 202,
+  "objects": 15430,
+  "bytes_own": 91728
+ },
+ "122": {
+  "uses": 4,
+  "multi": false,
+  "box_m": [
+   282,
+   269
+  ],
+  "asphalt": 74,
+  "tracks": 169,
+  "edges": [
+   [
+    1,
+    3.2,
+    4
+   ],
+   [
+    3,
+    -0.1,
+    4
+   ],
+   [
+    5,
+    -1.6,
+    4
+   ]
+  ],
+  "trees": 723,
+  "buildings": 48,
+  "plants": 7918,
+  "props": 416,
+  "stickers": 616,
+  "stones": 310,
+  "wet": 47,
+  "objects": 10281,
+  "bytes_own": 128
+ },
+ "114": {
+  "uses": 3,
+  "multi": false,
+  "box_m": [
+   299,
+   274
+  ],
+  "asphalt": 83,
+  "tracks": 170,
+  "edges": [
+   [
+    0,
+    2.3,
+    9
+   ],
+   [
+    1,
+    -0.4,
+    6
+   ]
+  ],
+  "trees": 126,
+  "buildings": 11,
+  "plants": 9112,
+  "props": 520,
+  "stickers": 855,
+  "stones": 1091,
+  "wet": 162,
+  "objects": 11968,
+  "bytes_own": 69824
+ },
+ "86": {
+  "uses": 3,
+  "multi": false,
+  "box_m": [
+   282,
+   281
+  ],
+  "asphalt": 0,
+  "tracks": 64,
+  "edges": [],
+  "trees": 672,
+  "buildings": 5,
+  "plants": 8725,
+  "props": 277,
+  "stickers": 1408,
+  "stones": 1618,
+  "wet": 157,
+  "objects": 12769,
+  "bytes_own": 23792
+ },
+ "9": {
+  "uses": 3,
+  "multi": false,
+  "box_m": [
+   278,
+   249
+  ],
+  "asphalt": 103,
+  "tracks": 282,
+  "edges": [
+   [
+    2,
+    -0.5,
+    10
+   ],
+   [
+    4,
+    0.1,
+    6
+   ]
+  ],
+  "trees": 193,
+  "buildings": 463,
+  "plants": 9156,
+  "props": 2924,
+  "stickers": 5628,
+  "stones": 240,
+  "wet": 543,
+  "objects": 19925,
+  "bytes_own": 1728
+ },
+ "155": {
+  "uses": 3,
+  "multi": false,
+  "box_m": [
+   281,
+   264
+  ],
+  "asphalt": 16,
+  "tracks": 74,
+  "edges": [
+   [
+    4,
+    -1.4,
+    4
+   ]
+  ],
+  "trees": 248,
+  "buildings": 10,
+  "plants": 5663,
+  "props": 376,
+  "stickers": 739,
+  "stones": 231,
+  "wet": 47,
+  "objects": 7357,
+  "bytes_own": 82368
+ },
+ "145": {
+  "uses": 3,
+  "multi": false,
+  "box_m": [
+   304,
+   266
+  ],
+  "asphalt": 129,
+  "tracks": 1,
+  "edges": [
+   [
+    1,
+    -0.1,
+    7
+   ],
+   [
+    4,
+    -0.1,
+    6
+   ]
+  ],
+  "trees": 1120,
+  "buildings": 0,
+  "plants": 8648,
+  "props": 82,
+  "stickers": 1040,
+  "stones": 432,
+  "wet": 5,
+  "objects": 11452,
+  "bytes_own": 25600
+ },
+ "176": {
+  "uses": 3,
+  "multi": false,
+  "box_m": [
+   282,
+   267
+  ],
+  "asphalt": 72,
+  "tracks": 155,
+  "edges": [
+   [
+    0,
+    0.1,
+    6
+   ],
+   [
+    5,
+    -15.7,
+    5
+   ]
+  ],
+  "trees": 426,
+  "buildings": 10,
+  "plants": 6132,
+  "props": 416,
+  "stickers": 746,
+  "stones": 389,
+  "wet": 84,
+  "objects": 8346,
+  "bytes_own": 67872
+ },
+ "185": {
+  "uses": 3,
+  "multi": false,
+  "box_m": [
+   245,
+   280
+  ],
+  "asphalt": 0,
+  "tracks": 1,
+  "edges": [],
+  "trees": 57,
+  "buildings": 0,
+  "plants": 2113,
+  "props": 5,
+  "stickers": 462,
+  "stones": 103,
+  "wet": 1204,
+  "objects": 2741,
+  "bytes_own": 4320
+ },
+ "82": {
+  "uses": 2,
+  "multi": true,
+  "box_m": [
+   276,
+   487
+  ],
+  "asphalt": 0,
+  "tracks": 104,
+  "edges": [],
+  "trees": 1626,
+  "buildings": 7,
+  "plants": 20678,
+  "props": 512,
+  "stickers": 2025,
+  "stones": 3331,
+  "wet": 101,
+  "objects": 28283,
+  "bytes_own": 53184
+ },
+ "151": {
+  "uses": 2,
+  "multi": false,
+  "box_m": [
+   293,
+   259
+  ],
+  "asphalt": 0,
+  "tracks": 48,
+  "edges": [],
+  "trees": 1307,
+  "buildings": 0,
+  "plants": 9958,
+  "props": 55,
+  "stickers": 918,
+  "stones": 345,
+  "wet": 30,
+  "objects": 12631,
+  "bytes_own": 45712
+ },
+ "19": {
+  "uses": 2,
+  "multi": true,
+  "box_m": [
+   311,
+   320
+  ],
+  "asphalt": 74,
+  "tracks": 221,
+  "edges": [],
+  "trees": 172,
+  "buildings": 447,
+  "plants": 8054,
+  "props": 2908,
+  "stickers": 4897,
+  "stones": 272,
+  "wet": 545,
+  "objects": 17928,
+  "bytes_own": 1728
+ },
+ "206": {
+  "uses": 2,
+  "multi": false,
+  "box_m": [
+   283,
+   285
+  ],
+  "asphalt": 0,
+  "tracks": 0,
+  "edges": [],
+  "trees": 1297,
+  "buildings": 0,
+  "plants": 7730,
+  "props": 0,
+  "stickers": 836,
+  "stones": 162,
+  "wet": 20,
+  "objects": 10025,
+  "bytes_own": 28768
+ },
+ "152": {
+  "uses": 2,
+  "multi": false,
+  "box_m": [
+   303,
+   251
+  ],
+  "asphalt": 0,
+  "tracks": 25,
+  "edges": [],
+  "trees": 886,
+  "buildings": 1,
+  "plants": 10208,
+  "props": 63,
+  "stickers": 1019,
+  "stones": 866,
+  "wet": 20,
+  "objects": 13068,
+  "bytes_own": 16320
+ },
+ "100": {
+  "uses": 2,
+  "multi": false,
+  "box_m": [
+   275,
+   285
+  ],
+  "asphalt": 68,
+  "tracks": 158,
+  "edges": [
+   [
+    3,
+    37.7,
+    3
+   ]
+  ],
+  "trees": 382,
+  "buildings": 13,
+  "plants": 11952,
+  "props": 524,
+  "stickers": 1278,
+  "stones": 892,
+  "wet": 1238,
+  "objects": 15269,
+  "bytes_own": 80592
+ },
+ "120": {
+  "uses": 2,
+  "multi": false,
+  "box_m": [
+   286,
+   273
+  ],
+  "asphalt": 0,
+  "tracks": 141,
+  "edges": [],
+  "trees": 193,
+  "buildings": 16,
+  "plants": 7825,
+  "props": 619,
+  "stickers": 886,
+  "stones": 2065,
+  "wet": 104,
+  "objects": 11745,
+  "bytes_own": 74000
+ },
+ "68": {
+  "uses": 2,
+  "multi": false,
+  "box_m": [
+   286,
+   252
+  ],
+  "asphalt": 177,
+  "tracks": 124,
+  "edges": [
+   [
+    1,
+    -0.1,
+    6
+   ],
+   [
+    2,
+    0.2,
+    8
+   ],
+   [
+    4,
+    -0.1,
+    6
+   ]
+  ],
+  "trees": 265,
+  "buildings": 8,
+  "plants": 5754,
+  "props": 572,
+  "stickers": 919,
+  "stones": 2060,
+  "wet": 109,
+  "objects": 9881,
+  "bytes_own": 44432
+ },
+ "205": {
+  "uses": 2,
+  "multi": false,
+  "box_m": [
+   278,
+   266
+  ],
+  "asphalt": 0,
+  "tracks": 2,
+  "edges": [],
+  "trees": 1102,
+  "buildings": 1,
+  "plants": 7788,
+  "props": 70,
+  "stickers": 1010,
+  "stones": 887,
+  "wet": 0,
+  "objects": 10860,
+  "bytes_own": 13376
+ },
+ "188": {
+  "uses": 2,
+  "multi": false,
+  "box_m": [
+   289,
+   285
+  ],
+  "asphalt": 193,
+  "tracks": 108,
+  "edges": [],
+  "trees": 108,
+  "buildings": 18,
+  "plants": 3523,
+  "props": 540,
+  "stickers": 754,
+  "stones": 188,
+  "wet": 52,
+  "objects": 5434,
+  "bytes_own": 45328
+ },
+ "23": {
+  "uses": 2,
+  "multi": false,
+  "box_m": [
+   277,
+   255
+  ],
+  "asphalt": 172,
+  "tracks": 143,
+  "edges": [
+   [
+    3,
+    0.5,
+    8
+   ],
+   [
+    5,
+    -0.3,
+    7
+   ]
+  ],
+  "trees": 245,
+  "buildings": 14,
+  "plants": 5329,
+  "props": 392,
+  "stickers": 1076,
+  "stones": 435,
+  "wet": 34,
+  "objects": 7885,
+  "bytes_own": 96
+ },
+ "30": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   284,
+   294
+  ],
+  "asphalt": 41,
+  "tracks": 208,
+  "edges": [
+   [
+    0,
+    -0.2,
+    2
+   ]
+  ],
+  "trees": 286,
+  "buildings": 594,
+  "plants": 7054,
+  "props": 3610,
+  "stickers": 6333,
+  "stones": 237,
+  "wet": 667,
+  "objects": 19620,
+  "bytes_own": 688
+ },
+ "5": {
+  "uses": 1,
+  "multi": true,
+  "box_m": [
+   705,
+   394
+  ],
+  "asphalt": 51,
+  "tracks": 503,
+  "edges": [],
+  "trees": 466,
+  "buildings": 3259,
+  "plants": 15575,
+  "props": 12950,
+  "stickers": 31811,
+  "stones": 355,
+  "wet": 3408,
+  "objects": 71353,
+  "bytes_own": 220448
+ },
+ "8": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   295,
+   265
+  ],
+  "asphalt": 67,
+  "tracks": 157,
+  "edges": [
+   [
+    0,
+    0.1,
+    9
+   ]
+  ],
+  "trees": 307,
+  "buildings": 659,
+  "plants": 8961,
+  "props": 3147,
+  "stickers": 6791,
+  "stones": 206,
+  "wet": 717,
+  "objects": 21733,
+  "bytes_own": 496
+ },
+ "29": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   284,
+   249
+  ],
+  "asphalt": 71,
+  "tracks": 256,
+  "edges": [
+   [
+    4,
+    0.1,
+    6
+   ]
+  ],
+  "trees": 227,
+  "buildings": 369,
+  "plants": 10339,
+  "props": 2505,
+  "stickers": 4003,
+  "stones": 286,
+  "wet": 473,
+  "objects": 18640,
+  "bytes_own": 1232
+ },
+ "78": {
+  "uses": 1,
+  "multi": true,
+  "box_m": [
+   473,
+   373
+  ],
+  "asphalt": 154,
+  "tracks": 193,
+  "edges": [],
+  "trees": 219,
+  "buildings": 67,
+  "plants": 7781,
+  "props": 731,
+  "stickers": 1074,
+  "stones": 321,
+  "wet": 67,
+  "objects": 10540,
+  "bytes_own": 67824
+ },
+ "124": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   284,
+   251
+  ],
+  "asphalt": 134,
+  "tracks": 40,
+  "edges": [
+   [
+    0,
+    0.5,
+    7
+   ],
+   [
+    1,
+    0.1,
+    6
+   ],
+   [
+    2,
+    0.2,
+    7
+   ],
+   [
+    5,
+    -2.4,
+    4
+   ]
+  ],
+  "trees": 661,
+  "buildings": 11,
+  "plants": 10610,
+  "props": 547,
+  "stickers": 771,
+  "stones": 209,
+  "wet": 25,
+  "objects": 12983,
+  "bytes_own": 74224
+ },
+ "28": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   275,
+   258
+  ],
+  "asphalt": 77,
+  "tracks": 252,
+  "edges": [
+   [
+    4,
+    0.1,
+    6
+   ]
+  ],
+  "trees": 204,
+  "buildings": 530,
+  "plants": 8530,
+  "props": 3291,
+  "stickers": 4954,
+  "stones": 286,
+  "wet": 637,
+  "objects": 19028,
+  "bytes_own": 1152
+ },
+ "21": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   284,
+   252
+  ],
+  "asphalt": 47,
+  "tracks": 190,
+  "edges": [
+   [
+    0,
+    -0.2,
+    2
+   ]
+  ],
+  "trees": 227,
+  "buildings": 690,
+  "plants": 7852,
+  "props": 3778,
+  "stickers": 6354,
+  "stones": 237,
+  "wet": 753,
+  "objects": 20728,
+  "bytes_own": 496
+ },
+ "25": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   286,
+   285
+  ],
+  "asphalt": 85,
+  "tracks": 230,
+  "edges": [
+   [
+    0,
+    -0.2,
+    2
+   ],
+   [
+    4,
+    0.1,
+    6
+   ]
+  ],
+  "trees": 227,
+  "buildings": 671,
+  "plants": 7550,
+  "props": 3641,
+  "stickers": 6102,
+  "stones": 237,
+  "wet": 744,
+  "objects": 19967,
+  "bytes_own": 2128
+ },
+ "83": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   289,
+   279
+  ],
+  "asphalt": 0,
+  "tracks": 72,
+  "edges": [],
+  "trees": 544,
+  "buildings": 4,
+  "plants": 10364,
+  "props": 494,
+  "stickers": 1022,
+  "stones": 373,
+  "wet": 45,
+  "objects": 12873,
+  "bytes_own": 53888
+ },
+ "154": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   278,
+   248
+  ],
+  "asphalt": 159,
+  "tracks": 55,
+  "edges": [
+   [
+    0,
+    0.8,
+    8
+   ],
+   [
+    1,
+    0.7,
+    4
+   ],
+   [
+    2,
+    -0.4,
+    7
+   ],
+   [
+    4,
+    -0.9,
+    6
+   ]
+  ],
+  "trees": 400,
+  "buildings": 12,
+  "plants": 7934,
+  "props": 626,
+  "stickers": 696,
+  "stones": 1088,
+  "wet": 95,
+  "objects": 10970,
+  "bytes_own": 141952
+ },
+ "1": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   273,
+   248
+  ],
+  "asphalt": 97,
+  "tracks": 196,
+  "edges": [
+   [
+    4,
+    0.1,
+    6
+   ],
+   [
+    5,
+    -0.5,
+    10
+   ]
+  ],
+  "trees": 185,
+  "buildings": 699,
+  "plants": 7348,
+  "props": 3342,
+  "stickers": 7794,
+  "stones": 153,
+  "wet": 761,
+  "objects": 21285,
+  "bytes_own": 512
+ },
+ "4": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   292,
+   264
+  ],
+  "asphalt": 79,
+  "tracks": 188,
+  "edges": [
+   [
+    1,
+    0.1,
+    6
+   ],
+   [
+    3,
+    -0.2,
+    2
+   ]
+  ],
+  "trees": 188,
+  "buildings": 562,
+  "plants": 8269,
+  "props": 3084,
+  "stickers": 6087,
+  "stones": 212,
+  "wet": 617,
+  "objects": 19749,
+  "bytes_own": 496
+ },
+ "12": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   288,
+   271
+  ],
+  "asphalt": 64,
+  "tracks": 235,
+  "edges": [
+   [
+    1,
+    -1.5,
+    3
+   ]
+  ],
+  "trees": 275,
+  "buildings": 338,
+  "plants": 9048,
+  "props": 2411,
+  "stickers": 4840,
+  "stones": 256,
+  "wet": 433,
+  "objects": 18413,
+  "bytes_own": 912
+ },
+ "18": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   284,
+   278
+  ],
+  "asphalt": 41,
+  "tracks": 200,
+  "edges": [
+   [
+    0,
+    -0.2,
+    2
+   ]
+  ],
+  "trees": 210,
+  "buildings": 605,
+  "plants": 7353,
+  "props": 3656,
+  "stickers": 6309,
+  "stones": 216,
+  "wet": 677,
+  "objects": 19841,
+  "bytes_own": 496
+ },
+ "7": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   276,
+   246
+  ],
+  "asphalt": 178,
+  "tracks": 167,
+  "edges": [
+   [
+    1,
+    0.1,
+    6
+   ],
+   [
+    4,
+    0.1,
+    6
+   ]
+  ],
+  "trees": 126,
+  "buildings": 431,
+  "plants": 9178,
+  "props": 2337,
+  "stickers": 4688,
+  "stones": 206,
+  "wet": 516,
+  "objects": 18210,
+  "bytes_own": 14960
+ },
+ "89": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   282,
+   249
+  ],
+  "asphalt": 75,
+  "tracks": 274,
+  "edges": [
+   [
+    1,
+    17.5,
+    5
+   ],
+   [
+    4,
+    19.3,
+    3
+   ]
+  ],
+  "trees": 570,
+  "buildings": 41,
+  "plants": 10923,
+  "props": 1078,
+  "stickers": 689,
+  "stones": 315,
+  "wet": 54,
+  "objects": 13965,
+  "bytes_own": 101984
+ },
+ "121": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   280,
+   263
+  ],
+  "asphalt": 112,
+  "tracks": 122,
+  "edges": [
+   [
+    1,
+    0.3,
+    6
+   ],
+   [
+    2,
+    0.7,
+    6
+   ],
+   [
+    4,
+    -0.8,
+    6
+   ]
+  ],
+  "trees": 329,
+  "buildings": 20,
+  "plants": 8396,
+  "props": 524,
+  "stickers": 754,
+  "stones": 693,
+  "wet": 55,
+  "objects": 10950,
+  "bytes_own": 60640
+ },
+ "113": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   270,
+   259
+  ],
+  "asphalt": 169,
+  "tracks": 147,
+  "edges": [
+   [
+    1,
+    0.2,
+    9
+   ],
+   [
+    2,
+    -0.5,
+    8
+   ],
+   [
+    3,
+    -0.0,
+    7
+   ]
+  ],
+  "trees": 96,
+  "buildings": 2,
+  "plants": 8014,
+  "props": 321,
+  "stickers": 713,
+  "stones": 547,
+  "wet": 69,
+  "objects": 10023,
+  "bytes_own": 62368
+ },
+ "210": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   284,
+   246
+  ],
+  "asphalt": 142,
+  "tracks": 59,
+  "edges": [
+   [
+    0,
+    0.7,
+    6
+   ],
+   [
+    1,
+    0.1,
+    6
+   ],
+   [
+    4,
+    -1.2,
+    6
+   ],
+   [
+    5,
+    -2.4,
+    4
+   ]
+  ],
+  "trees": 590,
+  "buildings": 37,
+  "plants": 7418,
+  "props": 502,
+  "stickers": 700,
+  "stones": 334,
+  "wet": 47,
+  "objects": 9789,
+  "bytes_own": 99424
+ },
+ "148": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   287,
+   263
+  ],
+  "asphalt": 0,
+  "tracks": 20,
+  "edges": [],
+  "trees": 70,
+  "buildings": 2,
+  "plants": 7131,
+  "props": 100,
+  "stickers": 1383,
+  "stones": 195,
+  "wet": 2746,
+  "objects": 8901,
+  "bytes_own": 34304
+ },
+ "6": {
+  "uses": 1,
+  "multi": true,
+  "box_m": [
+   329,
+   257
+  ],
+  "asphalt": 68,
+  "tracks": 166,
+  "edges": [],
+  "trees": 382,
+  "buildings": 608,
+  "plants": 9451,
+  "props": 3277,
+  "stickers": 6884,
+  "stones": 212,
+  "wet": 664,
+  "objects": 22542,
+  "bytes_own": 560
+ },
+ "153": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   293,
+   259
+  ],
+  "asphalt": 0,
+  "tracks": 40,
+  "edges": [],
+  "trees": 947,
+  "buildings": 4,
+  "plants": 8121,
+  "props": 105,
+  "stickers": 925,
+  "stones": 297,
+  "wet": 27,
+  "objects": 10439,
+  "bytes_own": 11232
+ },
+ "10": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   278,
+   256
+  ],
+  "asphalt": 69,
+  "tracks": 246,
+  "edges": [
+   [
+    4,
+    0.1,
+    6
+   ]
+  ],
+  "trees": 193,
+  "buildings": 473,
+  "plants": 9363,
+  "props": 2884,
+  "stickers": 5668,
+  "stones": 237,
+  "wet": 548,
+  "objects": 20196,
+  "bytes_own": 2208
+ },
+ "99": {
+  "uses": 1,
+  "multi": true,
+  "box_m": [
+   722,
+   702
+  ],
+  "asphalt": 0,
+  "tracks": 422,
+  "edges": [],
+  "trees": 8947,
+  "buildings": 16,
+  "plants": 56416,
+  "props": 741,
+  "stickers": 7135,
+  "stones": 3684,
+  "wet": 208,
+  "objects": 77361,
+  "bytes_own": 161392
+ },
+ "2": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   292,
+   264
+  ],
+  "asphalt": 79,
+  "tracks": 190,
+  "edges": [
+   [
+    1,
+    0.1,
+    6
+   ],
+   [
+    3,
+    -0.2,
+    2
+   ]
+  ],
+  "trees": 189,
+  "buildings": 640,
+  "plants": 7775,
+  "props": 3304,
+  "stickers": 6848,
+  "stones": 200,
+  "wet": 693,
+  "objects": 20443,
+  "bytes_own": 496
+ },
+ "27": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   278,
+   267
+  ],
+  "asphalt": 32,
+  "tracks": 202,
+  "edges": [],
+  "trees": 231,
+  "buildings": 682,
+  "plants": 7630,
+  "props": 3660,
+  "stickers": 6293,
+  "stones": 218,
+  "wet": 738,
+  "objects": 20098,
+  "bytes_own": 592
+ },
+ "11": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   275,
+   274
+  ],
+  "asphalt": 73,
+  "tracks": 224,
+  "edges": [
+   [
+    5,
+    -0.5,
+    10
+   ]
+  ],
+  "trees": 194,
+  "buildings": 692,
+  "plants": 8075,
+  "props": 4019,
+  "stickers": 7351,
+  "stones": 197,
+  "wet": 761,
+  "objects": 22099,
+  "bytes_own": 496
+ },
+ "3": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   275,
+   274
+  ],
+  "asphalt": 73,
+  "tracks": 212,
+  "edges": [
+   [
+    5,
+    -0.5,
+    10
+   ]
+  ],
+  "trees": 185,
+  "buildings": 751,
+  "plants": 7649,
+  "props": 4021,
+  "stickers": 7746,
+  "stones": 174,
+  "wet": 813,
+  "objects": 22219,
+  "bytes_own": 496
+ },
+ "147": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   282,
+   250
+  ],
+  "asphalt": 0,
+  "tracks": 34,
+  "edges": [],
+  "trees": 41,
+  "buildings": 3,
+  "plants": 5974,
+  "props": 176,
+  "stickers": 1590,
+  "stones": 53,
+  "wet": 4141,
+  "objects": 7871,
+  "bytes_own": 40912
+ },
+ "209": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   286,
+   248
+  ],
+  "asphalt": 193,
+  "tracks": 88,
+  "edges": [
+   [
+    0,
+    -0.0,
+    6
+   ],
+   [
+    1,
+    -2.1,
+    6
+   ],
+   [
+    3,
+    -0.2,
+    6
+   ],
+   [
+    4,
+    3.5,
+    4
+   ]
+  ],
+  "trees": 517,
+  "buildings": 33,
+  "plants": 6875,
+  "props": 1003,
+  "stickers": 949,
+  "stones": 1866,
+  "wet": 127,
+  "objects": 11536,
+  "bytes_own": 128
+ },
+ "13": {
+  "uses": 1,
+  "multi": true,
+  "box_m": [
+   477,
+   471
+  ],
+  "asphalt": 225,
+  "tracks": 614,
+  "edges": [],
+  "trees": 559,
+  "buildings": 2142,
+  "plants": 23073,
+  "props": 11346,
+  "stickers": 22341,
+  "stones": 548,
+  "wet": 2319,
+  "objects": 64882,
+  "bytes_own": 944320
+ },
+ "17": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   290,
+   252
+  ],
+  "asphalt": 84,
+  "tracks": 178,
+  "edges": [
+   [
+    0,
+    -0.2,
+    2
+   ],
+   [
+    3,
+    -0.2,
+    2
+   ],
+   [
+    5,
+    -0.5,
+    10
+   ]
+  ],
+  "trees": 215,
+  "buildings": 614,
+  "plants": 7256,
+  "props": 3583,
+  "stickers": 6326,
+  "stones": 231,
+  "wet": 693,
+  "objects": 19762,
+  "bytes_own": 480
+ },
+ "156": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   282,
+   247
+  ],
+  "asphalt": 75,
+  "tracks": 187,
+  "edges": [
+   [
+    1,
+    17.5,
+    5
+   ],
+   [
+    4,
+    19.3,
+    3
+   ]
+  ],
+  "trees": 515,
+  "buildings": 39,
+  "plants": 5858,
+  "props": 627,
+  "stickers": 650,
+  "stones": 284,
+  "wet": 68,
+  "objects": 8235,
+  "bytes_own": 67744
+ },
+ "31": {
+  "uses": 1,
+  "multi": true,
+  "box_m": [
+   311,
+   320
+  ],
+  "asphalt": 74,
+  "tracks": 210,
+  "edges": [],
+  "trees": 172,
+  "buildings": 447,
+  "plants": 8054,
+  "props": 2908,
+  "stickers": 4896,
+  "stones": 272,
+  "wet": 545,
+  "objects": 17918,
+  "bytes_own": 1376
+ },
+ "20": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   278,
+   270
+  ],
+  "asphalt": 32,
+  "tracks": 202,
+  "edges": [],
+  "trees": 231,
+  "buildings": 682,
+  "plants": 7630,
+  "props": 3660,
+  "stickers": 6298,
+  "stones": 218,
+  "wet": 735,
+  "objects": 20103,
+  "bytes_own": 784
+ },
+ "88": {
+  "uses": 1,
+  "multi": false,
+  "box_m": [
+   281,
+   248
+  ],
+  "asphalt": 74,
+  "tracks": 107,
+  "edges": [
+   [
+    1,
+    0.7,
+    4
+   ],
+   [
+    4,
+    -0.9,
+    6
+   ]
+  ],
+  "trees": 425,
+  "buildings": 42,
+  "plants": 8902,
+  "props": 795,
+  "stickers": 669,
+  "stones": 1217,
+  "wet": 98,
+  "objects": 12231,
+  "bytes_own": 81280
+ }
+}

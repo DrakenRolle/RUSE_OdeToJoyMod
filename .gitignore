@@ -1,0 +1,48 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# --- build products, caches, logs (generator/build_v2.py makes them again; several hold data read from the game) ---
+/build/
+*.npy
+*.pkl
+*.log
+
+# --- downloaded open data (generator/fetch_data.py downloads it again; data/raw-manifest.sha256 checks it) ---
+/data/raw/
+
+# --- the generated mod: made on each player's PC from their own game, never committed or attached to a release ---
+/mod/
+/dist/
+*.zip
+
+# --- never commit game files or bytes read from the game ---
+# (the D-Day measuring scripts in data/dday/scripts dump raw game data beside themselves: dday_scenery.bin, *.pkl, ...)
+/data/dday/**/*.bin
+*.dat
+*.edat
+*.ipk
+*.spk
+*.win
+*.tms
+*.tmst_pc
+*.tmst_chunk_pc
+*.dds
+*.tgv
+*.scenario
+*.xyz
+
+# --- the engine (RUSE-2.0-Project) is a git submodule pinned at 353690c, patched in place by tools/setup.ps1;
+#     .gitmodules sets ignore = dirty, so the applied patch does not show as a change here ---
+
+# --- editors / OS / local agent settings ---
+.claude/settings.local.json
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
