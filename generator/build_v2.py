@@ -615,6 +615,10 @@ def main() -> int:
     from rusemod.nav import Block
     blocked = seablocks.blocked_water(land, reach_r, px_m)
     zones = seablocks.circles(blocked, px_m)
+    from scipy import ndimage as _nd
+    _open = ~land & ~blocked & (_nd.distance_transform_edt(~land) * px_m > 2 * seablocks.SURF_M)
+    log(f"movement: sea and lakes left to units farther than {2 * seablocks.SURF_M:.0f} m from land: "
+        f"{_open.sum() / max(1, (~land).sum()):.2%} of the water")
     # no gap at the bridges: the build opens each bridge's deck after the mod's blocks (build.py: "the bridges'
     # decks opened to units, after the blocks"); a gap was wider than the deck and let units into the river beside
     # it (review 2026-11-07)
@@ -641,18 +645,25 @@ def main() -> int:
         discs = CO.town_discs(plan, over, hq_xy + [(x, y) for x, y, _r in depots], approaches, log)
         forests = CO.wood_tiles(samples)
         woods = CO.wood_blocks(plan, CO.wood_discs(samples, forests), discs)
-        wood_lanes = CO.lanes(CO.tile_roads(plan, tiles) + list(road_lines), woods, water_m)
+        keep_open = hq_xy + [(x, y) for x, y, _r in depots] + approaches
+        rock = CO.hex_blocks(plan, lambda hx: hx.cls == "rock", discs, keep_open)          # closed to vehicles
+        whole = CO.hex_blocks(plan, CO.whole_cover, discs, keep_open)                      # closed to vehicles
+        all_roads = CO.tile_roads(plan, tiles) + list(road_lines)
+        wood_lanes = CO.lanes(all_roads, woods + whole + rock, water_m)
         clearings = CO.wood_opens(plan, CO.wood_clearings(samples, forests), woods, water_m)
         maps = CO.local_maps(plan, tiles, samples, discs, log, water=sea, roads=road_lines, near_river=by_river)
         rest, rest_lanes = CO.town_rest(plan, tiles, samples, discs, water_m, road_lines)
-        tracks = CO.wood_tracks([(b.x, b.y, b.radius) for b in blocks] + rest, woods,
+        tracks = CO.wood_tracks([(b.x, b.y, b.radius) for b in blocks] + rest, woods + whole + rock,
                                 wood_lanes + rest_lanes, water_m, discs, log)
-        blocks += ([Block(x, y, rad, "vehicles") for x, y, rad in woods] + [Block(x, y, rad) for x, y, rad in rest]
+        blocks += ([Block(x, y, rad, "vehicles") for x, y, rad in woods + whole + rock]
+                   + [Block(x, y, rad) for x, y, rad in rest]
                    + [Block(x, y, rad, "vehicles", True) for x, y, rad in wood_lanes + clearings + tracks]
                    + [Block(x, y, rad, "all", True) for x, y, rad in rest_lanes])
         log(f"movement: the woods closed to vehicles by {len(woods):,} blocks ({len(forests)} forest "
-            f"tiles), {len(wood_lanes):,} opens along the roads through them and {len(clearings):,} over D-Day's "
-            f"clearings in them, {len(tracks):,} along tracks to the ground they cut off; the towns' ground no owner "
+            f"tiles) and {len(whole):,} whole wooded hexes no tile covers, the mountains' rock closed to vehicles "
+            f"({len(rock):,} hexes), {len(wood_lanes):,} opens along "
+            f"the roads through them and {len(clearings):,} over D-Day's clearings in them, {len(tracks):,} along "
+            f"tracks to the ground they cut off; the towns' ground no owner "
             f"holds closed by {len(rest):,} blocks with {len(rest_lanes):,} opens along their roads")
     emit.write(folder / "movement.toml",
                blocks_toml(blocks, "The sea and the lakes (along a simpler coast than the one drawn, on past the "

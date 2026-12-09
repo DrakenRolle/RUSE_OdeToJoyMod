@@ -26,9 +26,9 @@ from scipy import ndimage
 
 from . import config as C
 
-SURF_M = 60.0
-SMOOTH_M = 140.0
-RADII_M = (1600.0, 800.0, 400.0, 200.0, 110.0)
+SURF_M = 30.0                    # (60 until v0.1.0: with SMOOTH_M 140, every strait narrower than ~280 m, about 55 km
+SMOOTH_M = 60.0                  # real, was ground to units: "units can cross the sea", playtest 2026-12-09)
+RADII_M = (1600.0, 800.0, 400.0, 200.0, 110.0, 60.0)
 LAKE_RADII_M = (200.0, 110.0, 60.0, 35.0)   # a lake's own circles: narrow lakes (Geneva is ~140 m across) stay closed
 EDGE_M = 300.0                   # the water at the map's edge taken this far on past it (as its edge row and column):
 #                                  the grown movement graphs' circles reach up to 270 m past the edge (bigmap's lattice

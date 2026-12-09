@@ -497,6 +497,7 @@ TRACK_MIN_HA = 5.0               # ... a piece of ground the woods cut off from 
 TRACK_DEEP_M = 60.0              # ... which runs from ground this deep in the piece to ground this deep in the rest
 #                                  (the rasters' edge of the ground is not the graph's: a track ending at it stopped
 #                                  7 m short of the ground units stood on, and opened nothing, 2026-11-08)
+TOWN_RING_LOST_M = 100.0         # wood_tracks: a town disc and this ring round it no way through for vehicles
 TRACK_TOWN_M = 200.0             # ... and keeps this far off every town's disc: a town's local map takes the main
 #                                  graph's ground in it and the far side of every main circle reaching into it (up to
 #                                  225 m across on the grown lattice), filled back with circles of movement_least only,
@@ -539,7 +540,11 @@ def wood_tracks(shut: list, woods: list, along_roads: list, water_m, towns: list
     inf = ndimage.binary_opening(~hard, disk)
     veh = ndimage.binary_opening(~hard & ~_disc_raster(woods, shape, res), disk)
     veh |= _disc_raster(along_roads, shape, res) & ~hard
-    ys, xs = (np.arange(shape[0]) + 0.5) * res, (np.arange(shape[1]) + 0.5) * res
+    # a town's disc is no way through for vehicles: its local map takes the main graph's ground there, and ground
+    # reached only through it is cut off once the towns are laid (north of Oslo, 573 circles, check 2026-12-09)
+    # (grown by TOWN_RING_LOST_M: the main graph's refill round a disc loses much of the ground just outside it)
+    veh &= ~_disc_raster([(x, y, r + TOWN_RING_LOST_M * C.M) for x, y, r, _k in towns], shape, res)
+    ys, xs =(np.arange(shape[0]) + 0.5) * res, (np.arange(shape[1]) + 0.5) * res
     off = int(math.ceil((LANE_M + LANE_WATER_M) / TRACK_RES_M))
     way = ~ndimage.binary_dilation(hard, np.hypot(*np.mgrid[-off:off + 1, -off:off + 1]) <= off)
     way &= water_m(*np.meshgrid(xs, ys)) >= LANE_M + LANE_WATER_M
@@ -616,6 +621,35 @@ def along(line: np.ndarray, step: float) -> np.ndarray:
         n = max(1, math.ceil(math.hypot(*(b - a)) / step))
         pts.append(a + (b - a) * (np.arange(1, n + 1) / n)[:, None])
     return np.concatenate(pts)
+
+
+SPOT_CLEAR_M = 60.0              # no whole hex closed (hex_blocks) this near an HQ, a depot or a bridge's approach
+HEX_TOWN_CLEAR_M = 250.0         # ... or this near a town's owner disc (at 100 m the ground past Oslo was left with
+#                                  no way to it but through the town, check 2026-12-09)
+HEX_EDGE_CLEAR_M = 300.0         # ... or this near the map's edge: the graphs' ground past the edge, cut off behind a
+#                                  closed edge hex, was reached only through Oslo (573 circles, check 2026-12-09)
+
+
+def hex_blocks(plan: HP.Plan, pick, towns: list = (), spots: list = ()) -> list[tuple[float, float, float]]:
+    """One disc over each hex `pick(hx)` chooses, its corners included (HEX_RC + 1 m: a ridge one hex wide closes;
+    inscribed discs would leave every edge open but its middle), but none within WOOD_TOWN_CLEAR_M of a town's owner
+    disc (`towns`: town_discs, HEX_TOWN_CLEAR_M) or SPOT_CLEAR_M of a spot (`spots`: (x, y), HQs, depots, bridge approaches). Used for
+    the mountains' rock (closed to vehicles: tanks cross a mountain range on its roads, playtest 2026-12-09; closed to
+    infantry too it walled Italy off) and the
+    woods no D-Day tile covers (closed to vehicles like D-Day's forests: tanks hid in them, playtest 2026-12-09)."""
+    r = T.HEX_RC + C.M
+    edge = HEX_EDGE_CLEAR_M * C.M
+    out = [(round(hx.x, 1), round(hx.y, 1), round(r, 1)) for _k, hx in sorted(plan.hexes.items())
+           if hx.town is None and min(hx.x, hx.y, C.MAP_W - hx.x, C.MAP_H - hx.y) >= edge and pick(hx)]
+    if out and (towns or spots):
+        b = np.asarray(out)
+        clear = np.ones(len(b), bool)
+        for x, y, tr, _k in towns:
+            clear &= np.hypot(b[:, 0] - x, b[:, 1] - y) >= tr + r + HEX_TOWN_CLEAR_M * C.M
+        for x, y in spots:
+            clear &= np.hypot(b[:, 0] - x, b[:, 1] - y) >= r + SPOT_CLEAR_M * C.M
+        out = [z for z, ok in zip(out, clear) if ok]
+    return out
 
 
 def lanes(lines: list, blocks: list, water_m, radius_m: float = LANE_M, step_m: float = LANE_STEP_M,

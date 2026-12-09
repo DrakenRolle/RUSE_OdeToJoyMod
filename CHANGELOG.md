@@ -2,6 +2,20 @@
 
 All notable changes to Ode to Joy are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
+## [Unreleased]
+
+Fixes from the first playtests on Steam (build "v2_full6", engine build fingerprint `FZNG-BD8M`):
+
+- **Units could cross the sea.** Water narrower than about 280 m (55 km real) counted as land, and a 60 m strip of
+  shallow water ran along every coast. Now only water narrower than 120 m counts as land, the strip is 30 m wide, and
+  smaller sea blocks close the straits: 0.01 % of the water more than 60 m from land is left to units.
+- **Mountains were passable.** The mountains' rock hexes and the mountain forests are now closed to vehicles, like
+  D-Day's forests: tanks cross a mountain range on its roads. Infantry still climb them.
+- **Tanks hid in woods.** The wooded hexes no D-Day tile covers (mountain forests, wooded coasts and river banks)
+  hid units but were open to vehicles, so whole tank groups stood unseen in them. They are now closed to vehicles.
+- Tracks through the woods now also reach ground that the closures would leave reachable only through a town.
+- The vehicles' movement graph now uses 92 % of its 16-bit lists (71 % before); the infantry's 44 %.
+
 ## [0.1.0] – 2026-12-02
 
 This is the first release: the **v2 map**, "Europe (Ode to Joy)", an 8-player (4 v 4) BATTLES map for R.U.S.E.
