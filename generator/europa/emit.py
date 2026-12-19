@@ -20,7 +20,7 @@ game = "R.U.S.E. belongs to Eugen Systems and Ubisoft; this mod changes only the
 """
 
 
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 DESCRIPTION = ("One map of all Europe, 18 x 12 cells (1.5 x D-Day each way), dressed with D-Day's own hex tiles: "
                "relief, rivers crossed by bridges, forests, towns, roads and sectors generated from open geodata. "
                "8 players, 4 v 4.")                     # v2 (build_v2.py)

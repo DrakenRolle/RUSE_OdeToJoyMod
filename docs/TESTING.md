@@ -1,6 +1,6 @@
 # Testing the map in the game
 
-This checklist covers what v0.1.0 has not yet confirmed in the game, most important first. Build your copy first
+This checklist covers what v0.2.0 has not yet confirmed in the game, most important first. Build your copy first
 ([BUILDING.md](BUILDING.md)). Then start `RUSE.exe` **in the instance folder** (or run
 `tools\start-game.bat "<instance folder>"`), not the game from Steam.
 

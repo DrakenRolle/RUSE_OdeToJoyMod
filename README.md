@@ -12,7 +12,7 @@ repository's patch applied, then builds the map into a separate, modded copy of 
 
 This repository has everything you need to build it yourself: the generator, the engine patch, setup and build
 scripts, and the exact list of open-data files the release was made from. The
-[first release, v0.1.0](CHANGELOG.md), attaches only the engine patch: there is no ready-made mod to download. You
+[releases](CHANGELOG.md) attach only the engine patch: there is no ready-made mod to download. You
 generate the mod on your own PC, from your own copy of the game
 ([why](docs/BUILDING.md#what-is-not-in-this-repository-and-why)).
 
@@ -67,23 +67,22 @@ generator's own data; only the picture above them is a screenshot of the game.
 - **Open data only.** Natural Earth, AWS Terrain Tiles and ESA WorldCover, pinned file by file in
   [`data/raw-manifest.sha256`](data/raw-manifest.sha256).
 
-## Status (v0.1.0)
+## Status (v0.2.0)
 
-This is the first release, and it has been tested only in part. Please report what you find, using
-[docs/TESTING.md](docs/TESTING.md).
+Players on Steam have played v0.1.0, alone and with friends: the map loads in BATTLES and the frame rate is fine.
+Please report what you find, using [docs/TESTING.md](docs/TESTING.md).
 
-**Checked in the game:** the author played an earlier build of this same v2 map (build "v2_full3"). The map loaded
-in BATTLES and the frame rate was fine.
+**New in v0.2.0 (build "v2_full7"), from those reports; built and checked offline, not yet played:**
 
-**Built, but not yet played (new in v0.1.0, build "v2_full5"):**
+- units can no longer cross the sea: straits and the shallow strip along the coasts are closed;
+- mountains are closed to vehicles (rock and mountain forests): tanks cross a range on its roads, infantry can climb;
+- tanks can no longer hide in the woods no D-Day tile covers (mountain forests, wooded coasts and river banks): they
+  are closed to vehicles like D-Day's own forests.
 
-- both Vistula bridges at Warsaw are open (all 13 bridges are open in both movement graphs);
-- towns are solid: buildings are closed and streets open;
-- big woods are closed to vehicles but not to infantry;
-- hiding in woods works: the cover grid is laid square and centred like on every shipped map, from D-Day's own cover
-  under each tile.
+Still from v0.1.0: all 13 bridges open, solid towns (buildings closed, streets open), big woods closed to vehicles,
+hiding in woods.
 
-The release builds with **0 errors**. Its engine build fingerprint is **`1M9E-JBJH`** on the current Steam version
+The release builds with **0 errors**. Its engine build fingerprint is **`FZNG-BD8M`** on the current Steam version
 of the game.
 
 **Known risks and limits:**
@@ -91,7 +90,7 @@ of the game.
 - **75 local maps in each movement graph.** No shipped map has more than 48 (CompassRose), so this is untried in the
   game.
 - One movement circle has 43 links; the most on any shipped map is 37.
-- A shallow strip along the coasts is walkable.
+- The vehicles' movement graph uses 92 % of its 16-bit lists: there is little room for more closures.
 - A few roads enter a town without a "way in" circle at the town's rim.
 - Berlin's HQ stands on mended ground beside the town, not inside it.
 - The map's game type stays the 3 v 3 one of the D-Day scenario it is built on (now with 8 starting points); a

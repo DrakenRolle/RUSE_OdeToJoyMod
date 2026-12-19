@@ -2,9 +2,9 @@
 
 All notable changes to Ode to Joy are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
-## [Unreleased]
+## [0.2.0] – 2026-12-19
 
-Fixes from the first playtests on Steam (build "v2_full6", engine build fingerprint `FZNG-BD8M`):
+Fixes from the first playtests on Steam (build "v2_full7", engine build fingerprint `FZNG-BD8M`):
 
 - **Units could cross the sea.** Water narrower than about 280 m (55 km real) counted as land, and a 60 m strip of
   shallow water ran along every coast. Now only water narrower than 120 m counts as land, the strip is 30 m wide, and

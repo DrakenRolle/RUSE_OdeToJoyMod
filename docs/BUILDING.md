@@ -194,12 +194,12 @@ All players need **the same build**. At the end of a build the engine prints the
 wrote an instance, its join code:
 
 ```
-fingerprint: 1M9E-JBJH
+fingerprint: FZNG-BD8M
 join code: RUSE1:040QGW2P...
 ```
 
-Compare them: when they match, you have the same build. For v0.1.0 on the current Steam build of the game the
-fingerprint is **`1M9E-JBJH`** (checked on a fresh clone with an empty `build\`). Builds match when everyone uses
+Compare them: when they match, you have the same build. For v0.2.0 on the current Steam build of the game the
+fingerprint is **`FZNG-BD8M`** (v0.1.0: `1M9E-JBJH`, checked on a fresh clone with an empty `build\`). Builds match when everyone uses
 the same commit, `fetch_data.py` reports `0 missing, 0 different`, and the same game version is installed.
 
 ---
